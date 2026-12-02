@@ -52,16 +52,18 @@ jobs:
 
           echo "SSH key is valid"
 
-
+      
       - name: Upload to VPS
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           VPS_USER: ${{ secrets.VPS_USER }}
         run: |
           rsync -az --delete \
-            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes" \
+            --no-owner \
+            --no-group \
+            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes" \
             ./publish/ \
-            ${VPS_USER}@${VPS_HOST}:/var/www/flora/app/
+            "${VPS_USER}@${VPS_HOST}:/var/www/flora/app/"
 
       - name: Restart API
         env:
