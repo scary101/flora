@@ -7,5 +7,10 @@ namespace flora.Controllers
     [ApiController]
     public class TestController : ControllerBase
     {
+        [HttpGet("hello")]
+        public IActionResult Hello()
+        {
+            return Content("Flora API is working!");
+        }
     }
 }

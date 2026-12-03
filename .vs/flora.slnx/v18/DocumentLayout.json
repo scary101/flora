@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\meloc\\source\\repos\\flora\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|c:\\users\\meloc\\source\\repos\\flora\\flora\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|solutionrelative:flora\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|c:\\users\\meloc\\source\\repos\\flora\\flora\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|solutionrelative:flora\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|c:\\users\\meloc\\source\\repos\\flora\\flora\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|solutionrelative:flora\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|c:\\users\\meloc\\source\\repos\\flora\\flora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E196058F-180A-ADE5-E23A-F7B4D9D64A76}|flora\\flora.csproj|solutionrelative:flora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,29 +26,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "flora\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "flora\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\Program.cs",
+              "RelativeDocumentMoniker": "flora\\Program.cs",
+              "ToolTip": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\Program.cs",
+              "RelativeToolTip": "flora\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T21:29:56.286Z",
+              "WhenOpened": "2026-12-03T10:09:30.705Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "WeatherForecast.cs",
-              "DocumentMoniker": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\WeatherForecast.cs",
-              "RelativeDocumentMoniker": "flora\\WeatherForecast.cs",
-              "ToolTip": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\WeatherForecast.cs",
-              "RelativeToolTip": "flora\\WeatherForecast.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "flora\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\meloc\\source\\repos\\flora\\flora\\Controllers\\TestController.cs*",
+              "RelativeToolTip": "flora\\Controllers\\TestController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T21:29:52.68Z",
+              "WhenOpened": "2026-12-03T09:50:36.601Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
