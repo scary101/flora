@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("flora")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd6814783087244bf1ca35e2144442c672caf52f")]
 [assembly: System.Reflection.AssemblyProductAttribute("flora")]
 [assembly: System.Reflection.AssemblyTitleAttribute("flora")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
